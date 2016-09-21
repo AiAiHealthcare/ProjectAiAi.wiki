@@ -1,4 +1,4 @@
-Welcome to the Project AiAi legal strategy wiki!  Project AiAi is probably the first ever attempt at creating and donating an open-source CAD algorithm for medical use.  We are planning to donate our Lung Cancer detection algorithm to charitable hospitals in developing nations like India, Belraus, and Vietnam, and to organizations like Doctors without Borders.
+Welcome to the Project AiAi legal strategy wiki!  Project AiAi is probably the first ever attempt at creating and donating an open-source CAD algorithm for medical use.  We are planning to donate our Lung Cancer detection algorithm to charitable hospitals in developing nations like _India, Belraus,_ and _Vietnam_, and to organizations like _Doctors without Borders_.
 
 We need help from the legal community in USA and recipient countries to answer following questions:
 
