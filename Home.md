@@ -2,7 +2,7 @@ Welcome to the Project AiAi legal strategy wiki!  Project AiAi is probably the f
 
 We need help from the legal community in USA and recipient countries to answer following questions:
 
-1. [What is the best legal structure for incorporating Project AiAi: 501(c)(3)?  LLC?](https://github.com/AiAiHealthcare/ProjectAiAi/wiki/What-is-the-best-legal-structure-for-incorporating-Project-AiAi:-501(c)(3)%3F-LLC%3F)
+1. [What is the best legal structure for incorporating Project AiAi: 501(c)(3)?  LLC?](https://github.com/AiAiHealthcare/ProjectAiAi/wiki/What-is-the-best-legal-structure-for-incorporating-Project-AiAi%3F)
 1. [What should the User Agreement for recipients of the CAD algorithms look like?](https://github.com/AiAiHealthcare/ProjectAiAi/wiki/Open-Source-License-for-CAD)
 
 **Please edit this Wiki page to add your insights.** 
